@@ -1,0 +1,10 @@
+.carousel-inner{
+    height: 500px;
+}
+
+
+@media (min-width: 300px) {
+    .container, .container-md, .container-sm {
+        max-width: 300px;
+    }
+}
